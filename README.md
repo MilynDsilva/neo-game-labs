@@ -1,6 +1,7 @@
 # Neo Game Labs Platform
 
-The Neo Game Labs website for `neogamelabs.com`: our games, their release notes
+The Neo Game Labs website, live at
+[neogamelabs.com](https://neogamelabs.com): our games, their release notes
 and where to download them. The repository also has the player accounts, points
 wallet and admin tools, which the public pages do not use.
 
