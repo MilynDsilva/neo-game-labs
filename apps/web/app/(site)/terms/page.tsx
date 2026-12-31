@@ -40,7 +40,7 @@ export default function TermsPage() {
         <h2>Contact</h2>
         <p>
           Questions about these terms can be sent to{' '}
-          <a href="mailto:legal@neogamelabs.com">legal@neogamelabs.com</a>.
+          <a href="mailto:admin@neogamelabs.com">admin@neogamelabs.com</a>.
         </p>
       </section>
     </ContentPage>

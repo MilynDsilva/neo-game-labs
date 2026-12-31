@@ -18,12 +18,12 @@ export default function ContactPage() {
           For game and account assistance, include the game title and platform
           in the subject.
         </p>
-        <a href="mailto:support@neogamelabs.com">support@neogamelabs.com</a>
+        <a href="mailto:admin@neogamelabs.com">admin@neogamelabs.com</a>
       </section>
       <section>
         <h2>Business enquiries</h2>
         <p>For partnerships, publishing, and general studio enquiries:</p>
-        <a href="mailto:hello@neogamelabs.com">hello@neogamelabs.com</a>
+        <a href="mailto:admin@neogamelabs.com">admin@neogamelabs.com</a>
       </section>
     </ContentPage>
   );

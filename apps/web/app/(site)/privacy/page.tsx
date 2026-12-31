@@ -41,7 +41,7 @@ export default function PrivacyPage() {
         <h2>Contact</h2>
         <p>
           Privacy questions can be sent to{' '}
-          <a href="mailto:privacy@neogamelabs.com">privacy@neogamelabs.com</a>.
+          <a href="mailto:admin@neogamelabs.com">admin@neogamelabs.com</a>.
         </p>
       </section>
     </ContentPage>
