@@ -257,6 +257,13 @@ a {
   object-position: 50% 0;
   width: 100%;
 }
+.panel-cutout {
+  align-self: center;
+  height: 430px;
+  max-width: 100%;
+  object-fit: contain;
+  padding: 0 var(--side) 32px;
+}
 .lineup {
   align-items: flex-start;
   align-self: center;
@@ -526,7 +533,7 @@ a.card:hover :is(h2, h3) {
     padding-top: 0;
   }
   .panel:last-child:nth-child(odd) > * {
-    flex: 1 1 0;
+    flex: 0 0 50%;
     min-width: 0;
   }
   .panel:last-child:nth-child(odd) .panel-text {
@@ -559,6 +566,9 @@ a.card:hover :is(h2, h3) {
   }
   .panel-art {
     height: 360px;
+  }
+  .panel-cutout {
+    height: 320px;
   }
   .links {
     gap: 0 20px;
