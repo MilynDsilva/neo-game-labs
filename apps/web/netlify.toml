@@ -1,0 +1,39 @@
+# Hosting for the public website. In Netlify, the base directory is the
+# repository root and the package directory is apps/web.
+[build]
+  command = "pnpm --filter @neogamelabs/contracts build && pnpm --filter @neogamelabs/web build"
+  publish = "apps/web/.next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"
+  NEXT_PUBLIC_SITE_URL = "https://neogamelabs.com"
+  # The API is not hosted yet. Change both when it is, for example to
+  # https://api.neogamelabs.com, and remove the redirects below.
+  API_URL = "https://neogamelabs.com"
+  NEXT_PUBLIC_API_URL = "https://neogamelabs.com"
+
+# These pages need the API, so send visitors home until it is hosted.
+[[redirects]]
+  from = "/account"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/wallet"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/library"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/feedback"
+  to = "/"
+  status = 302
+  force = true
