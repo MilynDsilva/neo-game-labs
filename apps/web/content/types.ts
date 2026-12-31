@@ -62,10 +62,16 @@ export type Game = Readonly<{
   /** Used only when the game is first in the list. */
   headline: string;
   icon: Picture;
-  /** Panel on the home page. Give `lineup` to show cut-outs, not the icon. */
+  /**
+   * Panel on the home and games pages. It shows the icon unless you give
+   * see-through pictures: `cutout` (shown whole), `bust` (fills the panel, cut
+   * off at the bottom) or `lineup` (several people).
+   */
   panel: Readonly<{
     background: string;
     color: string;
+    cutout?: Picture;
+    bust?: Picture;
     lineup?: readonly Picture[];
   }>;
   /**

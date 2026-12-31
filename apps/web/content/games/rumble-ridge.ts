@@ -15,7 +15,14 @@ export const rumbleRidge: Game = {
     alt: 'An orange monster truck with flames from its exhausts',
     src: art('icon'),
   },
-  panel: { background: '#ff8a1f', color: '#2a1238' },
+  panel: {
+    background: '#ff8a1f',
+    color: '#2a1238',
+    cutout: {
+      alt: 'A flame-painted monster truck',
+      src: art('monster-truck-panel'),
+    },
+  },
   hero: {
     alt: 'A flame-painted monster truck driving through a desert canyon',
     position: '48% 70%',

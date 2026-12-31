@@ -14,7 +14,14 @@ export const deadCordon: Game = {
     alt: 'A black zombie shape with red eyes, arms raised',
     src: art('icon'),
   },
-  panel: { background: '#e2bd55', color: '#17190f' },
+  panel: {
+    background: '#e2bd55',
+    color: '#17190f',
+    bust: {
+      alt: 'A zombie with red eyes reaching out',
+      src: art('zombie-panel'),
+    },
+  },
   hero: {
     alt: 'A soldier facing zombies in a foggy street',
     position: '80% 30%',

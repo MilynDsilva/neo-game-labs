@@ -26,11 +26,17 @@ export function GamePanels({ games }: Readonly<{ games: readonly Game[] }>) {
                 <img alt={picture.alt} key={picture.src} src={picture.src} />
               ))}
             </div>
+          ) : game.panel.cutout ? (
+            <img
+              alt={game.panel.cutout.alt}
+              className="panel-cutout"
+              src={game.panel.cutout.src}
+            />
           ) : (
             <img
-              alt={game.icon.alt}
+              alt={(game.panel.bust ?? game.icon).alt}
               className="panel-art"
-              src={game.icon.src}
+              src={(game.panel.bust ?? game.icon).src}
             />
           )}
         </Link>
