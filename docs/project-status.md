@@ -4,7 +4,7 @@ This document is the canonical handoff record for Neo Game Labs customer
 dashboard work. Every agent must read it before starting a task and update it
 when a branch is merged, paused, superseded, or newly planned.
 
-Last updated: 2026-07-26
+Last updated: 2026-12-31
 
 ## Status legend
 
@@ -45,6 +45,17 @@ Last updated: 2026-07-26
 | Admin      | Protected API, operations dashboard, welcome and admin credits                  | `feat/admin-dashboard`           | `3aa1ea8`         | Complete   |
 
 ## Ready for review
+
+The public website was redesigned as a studio site, not a store (branch
+`feat/toy-box-site`). It shows Rumble Ridge, House of Alibis and Dead Cordon
+from files in `apps/web/content`, and does not use the API. The account, wallet,
+library and feedback pages still work, but the public pages no longer link to
+them. The old catalog, purchase and comment pages were replaced; their
+components and API are still in the repository. See `docs/adding-a-game.md`.
+
+Before launch: add store links when each game is live, check that the
+`@neogamelabs.com` addresses receive mail, and review the privacy notice and
+terms.
 
 | Phase   | Deliverable                                                     | Branch                   | Status           |
 | ------- | --------------------------------------------------------------- | ------------------------ | ---------------- |
