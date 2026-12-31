@@ -53,13 +53,14 @@ library and feedback pages still work, but the public pages no longer link to
 them. The old catalog, purchase and comment pages were replaced; their
 components and API are still in the repository. See `docs/adding-a-game.md`.
 
-Hosting: the public website goes on Netlify (branch `chore/netlify-hosting`,
-settings in `apps/web/netlify.toml`), with DNS and mail staying at Hostinger.
-The API, admin and database are not hosted yet, so `/account`, `/wallet`,
-`/library` and `/feedback` redirect to the home page there. Next: test the
-`.netlify.app` address, then connect `neogamelabs.com`.
+Hosting: the public website is live at `https://neogamelabs.com` since
+2026-12-31. It runs on Netlify from `master`, with settings in
+`apps/web/netlify.toml`. DNS and mail stay at Hostinger. The API, admin and
+database are not hosted yet, so `/account`, `/wallet`, `/library` and
+`/feedback` redirect to the home page there. How to update or fix the hosting is
+in the private `ai-knowledge-base` repository, `devops/netlify/README.md`.
 
-Before launch: add store links when each game is live, check that the
+Still to do: add store links when each game is live, check that the
 `@neogamelabs.com` addresses receive mail, and review the privacy notice and
 terms.
 
@@ -85,14 +86,14 @@ remains a separate launch decision.
 
 ## Remaining roadmap
 
-| Priority | Phase   | Work                                                       | Suggested branch           | Status                                |
-| -------- | ------- | ---------------------------------------------------------- | -------------------------- | ------------------------------------- |
-| 1        | Product | Customer journey and visual/responsive polish              | Focused feature branches   | Complete                              |
-| 2        | Product | Accessibility and automated browser quality                | Focused fix/chore branches | Complete                              |
-| 4        | 6       | Configure monitoring, backups, and restoration rehearsal   | Focused chore branches     | Deferred by product owner             |
-| 5        | 6       | Legal, tax, privacy, refunds, and acceptable-use review    | External review            | Deferred by product owner             |
-| Last     | 6       | Select host, deploy staging, then configure domain/DNS/TLS | Host-specific chore branch | Deferred until product polish         |
-| Paused   | 4       | Production payment-provider activation and live top-ups    | To be decided              | Blocked on compliant provider account |
+| Priority | Phase   | Work                                                          | Suggested branch           | Status                                |
+| -------- | ------- | ------------------------------------------------------------- | -------------------------- | ------------------------------------- |
+| 1        | Product | Customer journey and visual/responsive polish                 | Focused feature branches   | Complete                              |
+| 2        | Product | Accessibility and automated browser quality                   | Focused fix/chore branches | Complete                              |
+| 4        | 6       | Configure monitoring, backups, and restoration rehearsal      | Focused chore branches     | Deferred by product owner             |
+| 5        | 6       | Legal, tax, privacy, refunds, and acceptable-use review       | External review            | Deferred by product owner             |
+| Last     | 6       | Host the API, admin and database (the public website is live) | Host-specific chore branch | Not started                           |
+| Paused   | 4       | Production payment-provider activation and live top-ups       | To be decided              | Blocked on compliant provider account |
 
 ## Current local-development behavior
 
@@ -118,9 +119,9 @@ remains a separate launch decision.
 4. Review `feat/razorpay-topups`, including captured-payment verification and
    production credential handling.
 5. Browser automation, operations, legal
-   review, payments, hosting, and domain work are intentionally deferred by the
-   product owner.
-6. Per product-owner direction, hosting, domain, DNS, and deployment remain last
-   until the customer experience is working and visually approved.
+   review, payments, and API hosting are intentionally deferred by the product
+   owner.
+6. The public website is already hosted, with its domain and HTTPS. Do not set
+   them up again. A merge to `master` is meant to publish it.
 7. Update this file in every feature branch when its status, scope, blocker, or
    next action changes.
