@@ -1,51 +1,37 @@
 # Neo Game Labs Platform
 
-Customer-facing game catalog, points wallet, purchase library, and feedback
-platform for `neogamelabs.com`.
+The Neo Game Labs website for `neogamelabs.com`: our games, their release notes
+and where to download them. The repository also has the player accounts, points
+wallet and admin tools, which the public pages do not use.
 
 ## Product preview
 
-Discover original games through a cinematic storefront designed for players.
-
 <p align="center">
   <img
-    src="docs/product-images/home-top.png"
-    alt="Neo Game Labs storefront featuring the Neon Drift game"
+    src="docs/product-images/site-home.png"
+    alt="Home page with Rumble Ridge, House of Alibis and Dead Cordon"
     width="100%"
   />
 </p>
 
 <p align="center">
   <img
-    src="docs/product-images/home-bottom.png"
-    alt="Neo Game Labs catalog call to action"
+    src="docs/product-images/site-game.png"
+    alt="Rumble Ridge game page with its garage"
     width="100%"
   />
 </p>
 
-Players can manage their points wallet and send private, game-specific feedback
-from the same account experience.
+To add a game or a release note, read
+[docs/adding-a-game.md](docs/adding-a-game.md).
 
-<table>
-  <tr>
-    <td width="50%">
-      <img
-        src="docs/product-images/wallet.png"
-        alt="Neo Game Labs points wallet and top-up packages"
-      />
-    </td>
-    <td width="50%">
-      <img
-        src="docs/product-images/feedback.png"
-        alt="Neo Game Labs private player feedback form"
-      />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Points wallet</strong></td>
-    <td align="center"><strong>Player feedback</strong></td>
-  </tr>
-</table>
+To work on the public pages only, no database or API is needed:
+
+```bash
+pnpm install
+pnpm --filter @neogamelabs/contracts build
+pnpm --filter @neogamelabs/web dev
+```
 
 ## Applications
 
