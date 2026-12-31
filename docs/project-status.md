@@ -53,6 +53,12 @@ library and feedback pages still work, but the public pages no longer link to
 them. The old catalog, purchase and comment pages were replaced; their
 components and API are still in the repository. See `docs/adding-a-game.md`.
 
+Hosting: the public website goes on Netlify (branch `chore/netlify-hosting`,
+settings in `apps/web/netlify.toml`), with DNS and mail staying at Hostinger.
+The API, admin and database are not hosted yet, so `/account`, `/wallet`,
+`/library` and `/feedback` redirect to the home page there. Next: test the
+`.netlify.app` address, then connect `neogamelabs.com`.
+
 Before launch: add store links when each game is live, check that the
 `@neogamelabs.com` addresses receive mail, and review the privacy notice and
 terms.
