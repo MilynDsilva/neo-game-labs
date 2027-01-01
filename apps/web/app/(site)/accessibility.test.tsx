@@ -3,10 +3,15 @@ import axe from 'axe-core';
 import { describe, expect, it } from 'vitest';
 
 import { games } from '../../content/games';
+import ContactPage from './contact/page';
 import CreditsPage from './credits/page';
+import DeleteAccountPage from './delete-account/page';
 import GamePage from './games/[slug]/page';
 import GamesPage from './games/page';
 import Home from './page';
+import PrivacyPage from './privacy/page';
+import SupportPage from './support/page';
+import TermsPage from './terms/page';
 import UpdatesPage from './updates/page';
 
 async function expectNoAccessibilityViolations(
@@ -33,6 +38,11 @@ describe('public page accessibility', () => {
     ['games', GamesPage],
     ['updates', UpdatesPage],
     ['credits', CreditsPage],
+    ['privacy', PrivacyPage],
+    ['terms', TermsPage],
+    ['delete account', DeleteAccountPage],
+    ['support', SupportPage],
+    ['contact', ContactPage],
   ])('has no automated violations on the %s page', async (_name, Page) => {
     const { container } = render(<Page />);
     await expectNoAccessibilityViolations(container);
