@@ -60,9 +60,16 @@ database are not hosted yet, so `/account`, `/wallet`, `/library` and
 `/feedback` redirect to the home page there. How to update or fix the hosting is
 in the private `ai-knowledge-base` repository, `devops/netlify/README.md`.
 
-Still to do: add store links when each game is live, check that the
-`@neogamelabs.com` addresses receive mail, and review the privacy notice and
-terms.
+Still to do: add store links when each game is live, check that
+`admin@neogamelabs.com` receives mail, and have a lawyer review the legal pages.
+
+Legal pages (branch `feat/legal-pages`): `/privacy`, `/terms` and
+`/delete-account` describe what the website and the three games do today: no ads,
+analytics, payments or website accounts, and optional Google sign-in in Rumble
+Ridge and Dead Cordon. Update them, and the date on the page, before any of that
+changes, including when the API is hosted. Owner decisions still needed: the
+legal name and address of the business, the governing law, the minimum age (13
+in the draft) and the 30-day reply time.
 
 | Phase   | Deliverable                                                     | Branch                   | Status           |
 | ------- | --------------------------------------------------------------- | ------------------------ | ---------------- |

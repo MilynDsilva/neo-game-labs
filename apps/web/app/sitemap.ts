@@ -11,6 +11,7 @@ const pages = [
   '/contact',
   '/privacy',
   '/terms',
+  '/delete-account',
   '/credits',
 ];
 

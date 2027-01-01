@@ -505,11 +505,25 @@ a.card:hover :is(h2, h3) {
 .prose h2 {
   font-size: 34px;
 }
-.prose ul {
+.prose ul,
+.prose ol {
+  margin: 0;
   padding-left: 22px;
 }
 .prose li {
   padding: 5px 0;
+}
+.prose .in-short {
+  background: #fff;
+  border-radius: 26px;
+  padding: clamp(24px, 3vw, 36px);
+}
+.contents {
+  max-width: 42em;
+}
+.contents ol {
+  columns: 2 260px;
+  column-gap: 40px;
 }
 
 @media (max-width: 1000px) {
